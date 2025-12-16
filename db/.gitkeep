@@ -1,0 +1,4 @@
+# This directory will contain:
+# - migrations/ (SQL migration files)
+# - queries/ (SQLC query files)
+# - sqlc.yaml (SQLC configuration)

@@ -1,0 +1,6 @@
+# This directory will contain internal application code
+# Subdirectories will include:
+# - handlers/ (HTTP handlers)
+# - services/ (business logic)
+# - repository/ (data access layer)
+# - models/ (data models)
